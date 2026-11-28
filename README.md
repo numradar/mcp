@@ -1,4 +1,4 @@
-# @numradar/mcp
+# @numradar/mcp [![NumRadar MCP connector](https://glama.ai/mcp/connectors/app.numradar/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.numradar/mcp)
 
 Check whether phone numbers are registered on WhatsApp, from your AI agent.
 
