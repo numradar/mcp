@@ -1,5 +1,7 @@
 # @numradar/mcp [![NumRadar MCP connector](https://glama.ai/mcp/connectors/app.numradar/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.numradar/mcp)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-numradar-mcp-ff7b7e09/badge.svg)](https://www.tensorblock.co/mcp/servers/github-numradar-mcp-ff7b7e09)
+
 Check whether phone numbers are registered on WhatsApp, from your AI agent.
 
 [numradar](https://numradar.app) answers one question well: **is this number on WhatsApp?** This
